@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sakshi Kapase — Android Developer</title>
+    <meta name="description" content="Portfolio of Sakshi Kapase — Android Developer specializing in smart public transportation apps." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+    </style>
+  </head>
+  <body class="bg-slate-900 text-slate-100 antialiased">
+    <header class="max-w-6xl mx-auto p-6 flex justify-between items-center">
+      <div>
+        <a href="#" class="text-lg font-semibold">Sakshi Kapase</a>
+        <p class="text-sm text-slate-400">Android Developer</p>
+      </div>
+      <nav class="flex gap-4 items-center">
+        <a href="#about" class="text-sm hover:underline">About</a>
+        <a href="#experience" class="text-sm hover:underline">Experience</a>
+        <a href="#contributions" class="text-sm hover:underline">Projects</a>
+        <a href="#skills" class="text-sm hover:underline">Skills</a>
+        <a href="#education" class="text-sm hover:underline">Education</a>
+        <a href="#awards" class="text-sm hover:underline">Awards</a>
+        <a href="#contact" class="text-sm hover:underline">Contact</a>
+        <a class="ml-2 inline-block px-4 py-2 bg-indigo-600 text-white rounded-md text-sm" href="https://drive.google.com/drive/folders/1WFskcRyznR400AExe7tlPvyKUs5Kg_BL?usp=drive_link" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6 grid gap-16">
+      <!-- Hero -->
+      <section class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="space-y-4">
+          <h1 class="text-3xl md:text-4xl font-extrabold leading-tight">Hi, I'm <span class="text-white">Sakshi Kapase</span></h1>
+          <p class="text-slate-400">Passionate Android Developer with hands-on experience in building scalable, user-focused mobile apps. Specializing in <strong>smart public transportation</strong>, I’ve delivered solutions like ticket booking, QR ticketing, live bus tracking, trip planning, nearby stop detection, and secure UPI payments.</p>
+          <div class="flex gap-3 mt-4">
+            <a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-600 text-white" href="mailto:sakshikapase35@gmail.com">Email Me</a>
+            <a class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-slate-700" href="#projects">See Projects</a>
+          </div>
+        </div>
+        <div class="glass p-6 rounded-2xl border border-slate-800">
+          <h3 class="text-lg font-semibold">Quick Info</h3>
+          <p class="text-sm text-slate-400">📧 sakshikapase35@gmail.com</p>
+          <p class="text-sm text-slate-400">🔗 <a href="https://www.linkedin.com/in/kapase-sakshi" target="_blank" class="text-indigo-400">LinkedIn</a></p>
+          <p class="text-sm text-slate-400">📱 +91 7517871163</p>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <h2 class="text-2xl font-bold mb-4">About Me</h2>
+        <p class="text-slate-400">I love solving real-world problems with technology. Over the past year, I’ve worked on impactful smart public transportation apps, contributing to end-to-end development — from intuitive UI/UX with Material Components to robust backend API integration, always focusing on performance, clean architecture (MVVM), and seamless user experience.</p>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience">
+        <h2 class="text-2xl font-bold mb-6">Work Experience</h2>
+        <div class="space-y-6">
+          <div class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+            <h3 class="font-semibold">Android Developer — Iteration Technologies Pvt. Ltd. <span class="text-slate-400 text-sm">(Sep 2024 – Sep 2025)</span></h3>
+            <ul class="list-disc list-inside text-slate-400 text-sm mt-2 space-y-1">
+              <li>Launched smart ticket booking system reducing booking time by 40% and improving adoption.</li>
+              <li>Integrated QR-based ticketing, enabling real-time validation and fraud prevention.</li>
+              <li>Implemented live bus tracking with Google Maps API, reducing commuter queries by 30%.</li>
+              <li>Built trip planner and nearby stop detection, boosting daily active users by 20%.</li>
+              <li>Optimized ticket history and caching with Room DB, resulting in 50% faster data retrieval.</li>
+              <li>Integrated Razorpay & PhonePe SDKs with 95% transaction success rate.</li>
+              <li>Collaborated on scalable API design (Flask), improving backend efficiency by 25%.</li>
+              <li>Delivered Material Design–based UI, enhancing usability and engagement.</li>
+            </ul>
+          </div>
+
+          <section id="contributions">
+            <h2 class="text-2xl font-bold mb-6">Key Contributions</h2>
+            <div class="grid gap-6 md:grid-cols-2">
+              <article class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+                <h3 class="font-semibold">Smart Ticketing & QR Validation</h3>
+                <p class="text-sm text-slate-400 mt-2">Designed a complete booking flow with dynamic QR code generation, fare calculation, and real-time validation.</p>
+              </article>
+              <article class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+                <h3 class="font-semibold">Live Bus Tracking & Trip Planning</h3>
+                <p class="text-sm text-slate-400 mt-2">Integrated Google Maps API for real-time bus tracking, ETAs, and optimal route planning.</p>
+              </article>
+              <article class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+                <h3 class="font-semibold">Nearby Stop Detection</h3>
+                <p class="text-sm text-slate-400 mt-2">Implemented location-based nearest stop detection using Haversine logic and local caching.</p>
+              </article>
+              <article class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+                <h3 class="font-semibold">UPI Payment Integration</h3>
+                <p class="text-sm text-slate-400 mt-2">Enabled seamless UPI flows with Razorpay & PhonePe SDKs, handling verification and callbacks.</p>
+              </article>
+            </div>
+          </section>
+      </section>
+
+
+          <div class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+            <h3 class="font-semibold">Data Science Intern — Apply Buddy Technologies Pvt. Ltd. <span class="text-slate-400 text-sm">(Jun 2024 – Jun 2024)</span></h3>
+            <ul class="list-disc list-inside text-slate-400 text-sm mt-2 space-y-1">
+              <li>Performed data collection, preprocessing, and exploratory analysis for an international MS admission portal.</li>
+              <li>Built ML models predicting admission outcomes.</li>
+              <li>Conducted large dataset analysis and web scraping for insights.</li>
+            </ul>
+          </div>
+
+          <div class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+            <h3 class="font-semibold">Web Development Intern — Softron <span class="text-slate-400 text-sm">(Feb 2023 – May 2023)</span></h3>
+            <ul class="list-disc list-inside text-slate-400 text-sm mt-2 space-y-1">
+              <li>Built responsive web apps using HTML, CSS, Bootstrap, and JavaScript.</li>
+              <li>Handled database operations with MySQL.</li>
+              <li>Collaborated in a hybrid setup, gaining frontend and backend integration experience.</li>
+            </ul>
+          </div>
+        </div>
+
+
+
+      <!-- Skills -->
+      <section id="skills">
+        <h2 class="text-2xl font-bold mb-6">Skills & Tools</h2>
+        <div class="grid gap-3 grid-cols-2 md:grid-cols-4 text-sm">
+          <span class="px-3 py-2 bg-slate-800 rounded">Kotlin</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Java</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Retrofit</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Room DB</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Jetpack (ViewModel, LiveData, Navigation)</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Google Maps API</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Payments (Razorpay, PhonePe)</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Python (Flask)</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">Git</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">HTML, CSS, Bootstrap, JavaScript</span>
+          <span class="px-3 py-2 bg-slate-800 rounded">MySQL</span>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education">
+        <h2 class="text-2xl font-bold mb-6">Education</h2>
+        <div class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+          <h3 class="font-semibold">B.Tech in Computer Science — KIT’s College of Engineering (Autonomous)</h3>
+          <p class="text-sm text-slate-400">2019 – 2023 | CGPA: 8.04</p>
+        </div>
+      </section>
+
+      <!-- Awards -->
+      <section id="awards">
+        <h2 class="text-2xl font-bold mb-6">Awards & Recognition</h2>
+        <div class="p-5 bg-slate-800 rounded-lg border border-slate-700">
+          <p class="text-sm text-slate-400">🏆 Rising Star Award – Recognized for exceptional performance, innovation, and impactful contributions to smart public transportation projects.</p>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="bg-slate-900">
+        <div class="p-6 rounded-lg border border-slate-800 bg-gradient-to-b from-slate-900/60 to-transparent">
+          <h2 class="text-2xl font-bold">Get in Touch</h2>
+          <p class="text-slate-400 mt-2">I’m open to new opportunities, collaborations, and freelance projects.</p>
+          <div class="mt-6 grid md:grid-cols-2 gap-6">
+            <div>
+              <h3 class="font-medium">Contact Info</h3>
+              <p class="text-slate-400 mt-2">Email: <a class="text-indigo-400" href="mailto:sakshikapase35@gmail.com">sakshikapase35@gmail.com</a></p>
+              <p class="text-slate-400">LinkedIn: <a class="text-indigo-400" href="https://www.linkedin.com/in/kapase-sakshi" target="_blank">View Profile</a></p>
+              <p class="text-slate-400">Phone: +91 7517871163</p>
+            </div>
+            <form action="mailto:sakshikapase35@gmail.com" method="post" enctype="text/plain" class="space-y-3">
+              <input class="w-full p-3 rounded bg-slate-800 border border-slate-700" type="text" name="name" placeholder="Your name" required />
+              <input class="w-full p-3 rounded bg-slate-800 border border-slate-700" type="email" name="email" placeholder="Your email" required />
+              <textarea class="w-full p-3 rounded bg-slate-800 border border-slate-700" name="message" rows="4" placeholder="Message"></textarea>
+              <button type="submit" class="px-4 py-2 rounded bg-indigo-600 text-white">Send</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="text-center text-slate-500 text-sm py-6">© <span id="year"></span> Sakshi Kapase • Built with ❤️</footer>
+    </main>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
