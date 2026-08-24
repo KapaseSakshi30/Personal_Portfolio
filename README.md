@@ -1,39 +1,42 @@
 # 👋 Hi, I'm Sakshi Kapase
 
-### Android Developer | FinTech | Smart Transportation | Kotlin | Java
+### Software Developer | Android | FinTech | Smart Transportation | Kotlin | Java
 
-Android Developer with experience building robust mobile applications across **FinTech** and **Smart Public Transportation** domains.
+Software Developer with 2+ years of experience building scalable and robust software solutions across **FinTech, Smart Public Transportation, and Enterprise domains**.
 
-My experience includes developing secure fintech features, modular Android SDKs, smart ticketing systems, QR-based ticketing, live bus tracking, payment integrations, and location-based transportation solutions.
+My experience includes Android application development, secure fintech solutions, modular Android SDKs, smart ticketing systems, QR-based ticketing, live vehicle tracking, payment integrations, REST APIs, databases, and location-based solutions.
 
 ---
 
 ## 🚀 About Me
 
-- 📱 Android Developer with experience in **Kotlin, Java, Android, and Flutter**
+- 💻 Software Developer with 2+ years of experience in software development
+- 📱 Strong experience in **Android development using Kotlin and Java**
 - 💳 Experienced in building **FinTech applications and payment solutions**
 - 🚌 Worked on **Smart Public Transportation** applications
-- 🏗️ Experienced with **Clean Architecture, MVVM, and Multi-Module Android SDK development**
+- 🏗️ Experienced with **Clean Architecture, MVVM, and Multi-Module development**
 - 🔌 Experienced in **REST API integration using Retrofit**
-- 🗄️ Worked with **Room Database / SQLite and database design**
+- 🗄️ Worked with **Room Database, SQLite, MySQL, and database design**
 - 🗺️ Experience with **Maps API, GPS tracking, and location-based features**
 - 💰 Worked with **Razorpay, PhonePe, and UPI**
 - 🐍 Experience with **Python and Flask**
+- 📱 Experience developing **Flutter applications**
+- 🔧 Familiar with **Git, Android Studio, Postman, and software development workflows**
 - 🏆 Recipient of the **Rising Star Award**
 
 ---
 
 # 💼 Work Experience
 
-## Android Developer — BPSPLUS Pvt. Ltd. (PayRup)
+## Software Developer — BPSPLUS Pvt. Ltd. (PayRup)
 
 **October 2025 – Present**
 
-Working on secure FinTech solutions and modular Android SDK development.
+Working on secure **FinTech software solutions**, Android applications, and modular SDK development.
 
 ### Key Responsibilities
 
-- Built secure FinTech features including:
+- Developed secure FinTech features including:
   - DMT
   - AEPS
   - Biometric Payments
@@ -45,27 +48,32 @@ Working on secure FinTech solutions and modular Android SDK development.
   - MVVM
   - Multi-Module Architecture
 
-- Delivered smooth, **Material Design-based UI** for:
+- Built and maintained Android applications for:
   - Payments
   - Recharges
-  - Utilities
+  - Utility services
+  - Financial transactions
 
-- Collaborated with backend teams to develop **scalable API contracts** and improve response times.
+- Implemented smooth and responsive **Material Design-based UI**.
+
+- Integrated backend services through **REST APIs**.
+
+- Collaborated with backend teams to develop scalable API contracts and improve application performance.
 
 ### Tech Stack
 
 `Kotlin` `Java` `Android` `Flutter` `Android Studio`  
-`Clean Architecture` `MVVM` `Multi-Module SDK`
+`Clean Architecture` `MVVM` `Multi-Module SDK` `REST APIs`
 
 ---
 
-## Android Developer — Iteration Technologies Pvt. Ltd.
+## Software Developer — Iteration Technologies Pvt. Ltd.
 
 **September 2024 – September 2025**
 
-Contributed to the end-to-end development of robust mobile applications focused on **Smart Public Transportation solutions**.
+Contributed to the development of scalable software solutions focused on **Smart Public Transportation**.
 
-Worked across UI/UX development, backend integration, live tracking, and secure payment processing.
+Worked across Android application development, UI/UX, API integration, payment processing, databases, live tracking, and location-based services.
 
 ### Key Contributions
 
@@ -74,18 +82,19 @@ Worked across UI/UX development, backend integration, live tracking, and secure 
 - Built a smart ticket booking system that was **40% faster**.
 - Implemented **QR-based ticketing**.
 - Implemented **real-time ticket validation**.
+- Developed ticket history and ticket management functionality.
 
 #### 🚌 Smart Transportation
 
 - Implemented **live bus tracking**.
 - Developed a **Trip Planner**.
 - Implemented **nearby bus stop detection**.
-- Contributed to a **20% increase in DAU**.
+- Contributed to a **20% increase in Daily Active Users (DAU)**.
 
 #### ⚡ Performance & Offline Support
 
 - Optimized ticket history using **Room Database**.
-- Achieved **50% faster ticket history**.
+- Achieved **50% faster ticket history performance**.
 - Added **offline support** for ticket history.
 
 #### 💳 Payment Integration
@@ -96,15 +105,16 @@ Integrated multiple payment solutions:
 - PhonePe
 - UPI
 
-#### 🔌 API Optimization
+#### 🔌 API Development & Optimization
 
-- Improved API efficiency using **Python / Flask**.
+- Integrated REST APIs using **Retrofit**.
+- Worked with backend services built using **Python / Flask**.
 - Achieved **25% improvement in API efficiency**.
 
 #### 🎨 UI/UX
 
-- Delivered clean **Material Design UI**.
-- Focused on improving the overall user experience.
+- Developed clean and responsive **Material Design UI**.
+- Focused on improving application usability and user experience.
 
 #### 🚗 Flutter Applications
 
@@ -118,7 +128,8 @@ Developed Flutter applications for:
 ### Tech Stack
 
 `Kotlin` `Java` `Android` `Flutter` `Maps API`  
-`Retrofit` `Room` `Git` `Razorpay` `PhonePe` `Python` `Flask`
+`Retrofit` `Room` `SQLite` `Git` `Razorpay` `PhonePe`  
+`Python` `Flask` `REST API`
 
 ---
 
@@ -126,7 +137,7 @@ Developed Flutter applications for:
 
 **June 2024 – June 2024**
 
-Worked as a Data Scientist Intern for an international MS admission portal.
+Worked on data science and machine learning solutions for an international MS admission portal.
 
 ### Key Responsibilities
 
@@ -134,13 +145,13 @@ Worked as a Data Scientist Intern for an international MS admission portal.
 - Performed **data collection and preprocessing**.
 - Performed **exploratory data analysis** on large datasets.
 - Used official websites and assessment tools for data collection.
-- Worked on identifying patterns and trends in datasets.
-- Contributed to **team management** activities.
+- Identified patterns and trends in datasets.
+- Contributed to team management activities.
 
 ### Areas
 
-`Machine Learning` `Web Scraping` `Data Collection`  
-`Data Preprocessing` `Exploratory Data Analysis`
+`Python` `Machine Learning` `Web Scraping`  
+`Data Collection` `Data Preprocessing` `Exploratory Data Analysis`
 
 ---
 
@@ -148,7 +159,7 @@ Worked as a Data Scientist Intern for an international MS admission portal.
 
 **February 2023 – May 2023**
 
-Worked on building responsive web applications and database-integrated solutions.
+Worked on responsive web applications and database-integrated software solutions.
 
 ### Key Responsibilities
 
@@ -160,8 +171,8 @@ Worked on building responsive web applications and database-integrated solutions
 
 - Handled database operations using **MySQL**.
 - Worked on frontend development.
-- Worked on database integration.
-- Collaborated with the team in a hybrid work environment.
+- Integrated applications with databases.
+- Collaborated with the development team in a hybrid environment.
 
 ### Tech Stack
 
@@ -171,11 +182,23 @@ Worked on building responsive web applications and database-integrated solutions
 
 # 🛠️ Technical Skills
 
+## 💻 Software Development
+
+- Software Development
+- Object-Oriented Programming
+- Clean Architecture
+- MVVM
+- Multi-Module Architecture
+- REST API Integration
+- API Design & Integration
+- Database Design
+- Git & Version Control
+
 ## 📱 Android Development
 
 - Kotlin
 - Java
-- Android
+- Android SDK
 - Android Studio
 - Jetpack
 - ViewModel
@@ -184,22 +207,23 @@ Worked on building responsive web applications and database-integrated solutions
 - Room Database
 - Clean Architecture
 - MVVM
-- Multi-Module Architecture
-- Android SDK Development
+- Multi-Module Android SDK Development
 
 ## 🔌 APIs & Backend
 
 - Retrofit
-- REST API Integration
+- REST APIs
 - Python
 - Flask
+- API Integration
+- JSON
 
 ## 🗄️ Database
 
 - Room
 - SQLite
-- Database Design
 - MySQL
+- Database Design
 
 ## 💳 FinTech & Payments
 
@@ -217,9 +241,10 @@ Worked on building responsive web applications and database-integrated solutions
 - Maps API
 - GPS Tracking
 - Live Bus Tracking
+- Location Services
 - Location-based Features
 
-## 📱 Cross-Platform
+## 📱 Cross-Platform Development
 
 - Flutter
 
@@ -233,13 +258,16 @@ Worked on building responsive web applications and database-integrated solutions
 ## 🔧 Tools
 
 - Git
+- GitHub
 - Android Studio
+- Postman
 
 ## 💻 Programming Languages
 
 - Kotlin
 - Java
 - Python
+- SQL
 
 ---
 
@@ -268,7 +296,7 @@ Recognized for **exceptional performance, innovation, and impactful contribution
 | Achievement | Impact |
 |---|---:|
 | Smart Ticket Booking | **40% faster** |
-| Nearby Stops & Trip Planner | **20% DAU growth** |
+| Daily Active Users (DAU) | **20% growth** |
 | Ticket History Optimization | **50% faster** |
 | API Efficiency | **25% improvement** |
 
@@ -277,9 +305,11 @@ Recognized for **exceptional performance, innovation, and impactful contribution
 # 🚀 Areas of Expertise
 
 ```text
-Android Development
+Software Development
         ↓
 Kotlin + Java
+        ↓
+Android Development
         ↓
 MVVM + Clean Architecture
         ↓
@@ -287,9 +317,9 @@ Multi-Module Android SDK
         ↓
 REST APIs + Retrofit
         ↓
-Room Database
+Room + SQLite + MySQL
         ↓
-FinTech + Payments
+FinTech + Payment Solutions
         ↓
 Smart Transportation
         ↓
